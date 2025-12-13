@@ -3,19 +3,19 @@
 
 Tic Tac Toe 2 Player adalah permainan klasik berbasis terminal yang dikembangkan menggunakan bahasa C++ dengan bantuan library ncurses. Game ini memungkinkan dua pemain bermain secara bergantian dalam satu perangkat dengan tampilan antarmuka teks yang interaktif dan mudah digunakan.
 
-   ✨ Fitur Utama
+# ✨ Fitur Utama
 
-   🎲 Permainan Tic Tac Toe 3x3
+*  🎲 Permainan Tic Tac Toe 3x3
 
-   👥 Mode dua pemain (Player X vs Player O)
+*  👥 Mode dua pemain (Player X vs Player O)
 
-   ⌨️ Antarmuka terminal interaktif (Text User Interface)
+*  ⌨️ Antarmuka terminal interaktif (Text User Interface)
 
-   🔀 Navigasi kursor menggunakan tombol panah
+*  🔀 Navigasi kursor menggunakan tombol panah
 
-   ✔️ Penempatan simbol dengan tombol ENTER
+*  ✔️ Penempatan simbol dengan tombol ENTER
 
-   🏆 Deteksi otomatis pemenang dan hasil seri
+*  🏆 Deteksi otomatis pemenang dan hasil seri
 
 # 🎯 Cara Bermain
 
