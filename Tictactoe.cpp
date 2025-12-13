@@ -40,3 +40,35 @@ void Papannya(int cursorY, int cursorX) {
 
     refresh();
 }
+
+int main(){
+    initscr();
+    neocho();
+    curs_set(0);
+    keypad(stdscr, TRUE);
+
+    int cursorY = 0, cursorX = 0;
+    int PemainSekarang = 1;
+
+    while (true){
+        papannya(cursorY, cursorX);
+
+        int key = getch();
+
+        if (key == KEY_UP && cursorY > 0) cursorY--;
+        if (key == KEY_DOWN && cursorY < 2) cursorY++;
+        if (key == KEY_LEFT && cursorX > 0) cursorX--;
+        if (key == KEY_RIGHT && cursorX < 2) cursorX++;
+
+        if (key == '\n'){
+            if (Papan[cursorY][cursorX] == ' '){
+                if (PemainSekarang == 1)
+                    papan[cursorY][cursorX] = 'X';
+                else 
+                    Papan[cursorY][cursorX] = 'O';
+
+                PemainSekarang = (pemainSekarang == 1 ? 2 : 1);
+            }
+        }
+    }
+}
