@@ -70,5 +70,16 @@ int main(){
                 PemainSekarang = (pemainSekarang == 1 ? 2 : 1);
             }
         }
+   int pemenang() = checkpemenang();
+        if(pemenang == 1 || pemenang ==2) break;
+        if(!checkpapan()break;
     }
+    clear();
+    int result = checkmenang();
+    if(result == 2) mvprintw(5,5,"Seri gilakkk!");
+
+    refresh();
+    getch();
+    endwin();
+    return 0;
 }
